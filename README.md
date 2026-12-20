@@ -1,8 +1,8 @@
 # One Line From a Houseplant That Has Given Up
 
 ![Competition](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)
-![Rank](https://make.fun/badge/gemarizkyu/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22-entry/rank.svg)
-![Reward](https://make.fun/badge/gemarizkyu/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22-entry/reward.svg)
+![Rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/gemarizkyu/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22-entry/rank.svg)
+![Reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/gemarizkyu/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22-entry/reward.svg)
 
 Entry for the make.fun bounty [One Line From a Houseplant That Has Given Up](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22).
 
